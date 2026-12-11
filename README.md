@@ -24,6 +24,13 @@ durations measured out of the emulation, and the NRL rules had to be ported to
 the 6502 so the Apple II knows what the card is about to say. See
 [The vector head](https://github.com/lambdamikel/perfect-paul-ii#the-vector-head).
 
+**And it also speaks as a Votrax SC-01.** The same card runs a simulated
+SC-01-A as well, and the Apple II head has a second build for it: the same
+rules up to the phonemes, then the SC-01's own phonemes, durations and mouth
+table. So the 1985 head now talks with the voice of the Mockingboard and the
+TRS-80 Voice Synthesizer too. See
+[The SC-01 head](https://github.com/lambdamikel/perfect-paul-ii/blob/main/pico-apple2/vector-head/README.md#the-sc-01-head).
+
 ---
 
 ## Contents
@@ -638,7 +645,8 @@ emu/        lay6.lua      dumps a screen page and decodes the layout
 - The 1985 BASIC, the digitization, and *The Wrath of the CPC*: **Michael Wessel
   (LambdaMikel)**.
 - The Apple II port, which reuses `src/mkhead.py` whole and changes only the
-  target: **[Perfect Paul \]\[](https://github.com/lambdamikel/perfect-paul-ii)**.
+  target, for both of that card's chip voices, SP0256-AL2 and Votrax SC-01:
+  **[Perfect Paul \]\[](https://github.com/lambdamikel/perfect-paul-ii)**.
 - The Z80 port, the animation, the speech integration and this README: **Claude Code**
   (Claude Opus 5), 2026, working with Michael.
 - **LambdaSpeak**: https://github.com/lambdamikel/LambdaSpeak
